@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bansal Holidays – Discover curated holiday tours, weekend getaways, honeymoon specials, and adventure trips with best prices and flexible plans.">
+    <title>Bansal Holidays – Explore. Experience. Enjoy.</title>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%2348c1b5' d='M7 35l34-10-18-6z'/%3E%3Cpath fill='%23fff' d='M23 17l5 11 13-3z'/%3E%3C/svg%3E">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="#home" aria-label="Bansal Holidays home">
+          <span class="brand-badge">BH</span>
+          <span>Bansal Holidays</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#tours">Tours</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#stories">Stories</a>
+          <a href="#contact" class="nav-cta">Plan a Trip</a>
+        </nav>
+        <button class="menu-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="container hero-wrap">
+        <div class="hero-copy reveal">
+          <div class="hero-badges">
+            <span class="badge">Curated Trips</span>
+            <span class="badge">Flexible Plans</span>
+            <span class="badge">24×7 Support</span>
+          </div>
+          <h1>Explore. Experience. Enjoy your next holiday.</h1>
+          <p>From sun-kissed beaches to snow-capped peaks, discover handpicked tours with hassle-free planning and transparent pricing.</p>
+
+          <form id="searchForm" class="search" aria-label="Search trips">
+            <div class="ac-wrapper">
+              <input id="fromCity" name="from" type="text" placeholder="From (e.g., Delhi)" autocomplete="off" aria-label="From">
+              <div class="ac-list" role="listbox" aria-label="From suggestions"></div>
+            </div>
+            <div class="ac-wrapper">
+              <input id="toCity" name="to" type="text" placeholder="To (e.g., Mumbai)" autocomplete="off" aria-label="To">
+              <div class="ac-list" role="listbox" aria-label="To suggestions"></div>
+            </div>
+            <input name="when" type="date" aria-label="When">
+            <select name="guests" aria-label="Guests">
+              <option value="">Guests</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+            <button type="submit">Search Trips</button>
+          </form>
+
+          <div class="kpis">
+            <div class="kpi"><strong>2,500+</strong><small class="muted">Happy Travelers</small></div>
+            <div class="kpi"><strong>120+</strong><small class="muted">Curated Itineraries</small></div>
+            <div class="kpi"><strong>50+</strong><small class="muted">Global Destinations</small></div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-slider" aria-label="Featured destinations slideshow">
+            <div class="slide active"><img alt="Beach sunrise" loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"/></div>
+            <div class="slide"><img alt="Mountain valley" loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop"/></div>
+            <div class="slide"><img alt="City lights" loading="lazy" src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1600&auto=format&fit=crop"/></div>
+            <div class="hero-dots">
+              <button class="dot active" aria-label="Slide 1"></button>
+              <button class="dot" aria-label="Slide 2"></button>
+              <button class="dot" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section id="tours" class="section container">
+      <div class="head">
+        <h2>Featured Tours</h2>
+        <a href="#">View all</a>
+      </div>
+      <div id="searchResult" class="muted" style="margin:.4rem 0 1rem"></div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="beach">Beach</button>
+        <button class="filter" data-filter="mountain">Mountain</button>
+        <button class="filter" data-filter="city">City</button>
+        <button class="filter" data-filter="romance">Romance</button>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-category="beach">
+          <img alt="Maldives water villas" loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Maldives Escape</h3>
+            <p class="muted">4N/5D • Water Villas • All meals</p>
+            <div class="price"><strong>$899</strong><span class="tag">Beach</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="mountain">
+          <img alt="Himachal mountains" loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Himalayan Trek</h3>
+            <p class="muted">6N/7D • Guided • Camp stays</p>
+            <div class="price"><strong>$649</strong><span class="tag">Mountain</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="city">
+          <img alt="Paris city" loading="lazy" src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Paris Discovery</h3>
+            <p class="muted">3N/4D • Louvre • Eiffel Summit</p>
+            <div class="price"><strong>$799</strong><span class="tag">City</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="romance">
+          <img alt="Santorini sunsets" loading="lazy" src="https://images.unsplash.com/photo-1509130298739-651801c76e8d?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Santorini Honeymoon</h3>
+            <p class="muted">5N/6D • Cliff hotels • Sunset cruise</p>
+            <div class="price"><strong>$1099</strong><span class="tag">Romance</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="beach">
+          <img alt="Goa beach" loading="lazy" src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Goa Weekend</h3>
+            <p class="muted">2N/3D • Beach shacks • Water sports</p>
+            <div class="price"><strong>$199</strong><span class="tag">Beach</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="city">
+          <img alt="Dubai skyline" loading="lazy" src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?q=80&w=1200&auto=format&fit=crop"/>
+          <div class="body">
+            <h3>Dubai Delights</h3>
+            <p class="muted">4N/5D • Desert safari • Burj views</p>
+            <div class="price"><strong>$699</strong><span class="tag">City</span></div>
+            <div class="actions"><a class="btn" href="#contact">Details</a><a class="btn primary" href="#contact">Book Now</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="destinations" class="section container">
+      <div class="head">
+        <h2>Top Destinations</h2>
+        <a href="#">See more</a>
+      </div>
+      <div class="grid">
+        <figure class="tile reveal"><img alt="Bali" loading="lazy" src="https://images.unsplash.com/photo-1518544801976-3e186b8d5bb1?q=80&w=1200&auto=format&fit=crop"><figcaption class="label">Bali</figcaption></figure>
+        <figure class="tile reveal"><img alt="Kashmir" loading="lazy" src="https://images.unsplash.com/photo-1504439468489-c8920d796a29?q=80&w=1200&auto=format&fit=crop"><figcaption class="label">Kashmir</figcaption></figure>
+        <figure class="tile reveal"><img alt="Paris" loading="lazy" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop"><figcaption class="label">Paris</figcaption></figure>
+        <figure class="tile reveal"><img alt="Phuket" loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"><figcaption class="label">Phuket</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="stories" class="section container testimonials">
+      <div class="head">
+        <h2>Traveler Stories</h2>
+        <a href="#">All reviews</a>
+      </div>
+      <div class="t-wrap">
+        <div class="t-slide active">
+          <div class="t-card reveal">
+            <div class="t-meta"><div class="t-avatar"></div><div><strong>Riya S.</strong><div class="muted">Maldives</div></div></div>
+            <p>Flawless planning and stunning resorts. The team made our honeymoon unforgettable.</p>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card reveal">
+            <div class="t-meta"><div class="t-avatar"></div><div><strong>Arjun P.</strong><div class="muted">Himachal</div></div></div>
+            <p>Guides were super friendly, food was great, and the trek views were mind-blowing!</p>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card reveal">
+            <div class="t-meta"><div class="t-avatar"></div><div><strong>Meera K.</strong><div class="muted">Paris</div></div></div>
+            <p>Seamless itinerary with perfect timing for museums and the Eiffel Tower. Loved it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="head">
+        <h2>Photo Gallery</h2>
+        <a href="#">Open album</a>
+      </div>
+      <div class="gallery">
+        <img alt="Beach" loading="lazy" src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=800&auto=format&fit=crop">
+        <img alt="Snow" loading="lazy" src="https://images.unsplash.com/photo-1477414348463-c0eb7f1359b6?q=80&w=800&auto=format&fit=crop">
+        <img alt="City" loading="lazy" src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=800&auto=format&fit=crop">
+        <img alt="Desert" loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop">
+        <img alt="Lake" loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop">
+        <img alt="Cliffs" loading="lazy" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=800&auto=format&fit=crop">
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact">
+      <div>
+        <h2>Plan your holiday</h2>
+        <p class="muted">Tell us what you have in mind and we’ll craft a perfect trip. No hidden charges.</p>
+        <form class="form" aria-label="Contact form">
+          <div class="row">
+            <input required type="text" name="name" placeholder="Your Name" aria-label="Name">
+            <input required type="email" name="email" placeholder="Email" aria-label="Email">
+          </div>
+          <div class="row">
+            <input type="text" name="destination" placeholder="Preferred Destination" aria-label="Preferred Destination">
+            <input type="tel" name="phone" placeholder="Phone" aria-label="Phone">
+          </div>
+          <textarea rows="4" name="message" placeholder="Tell us about your dream trip" aria-label="Message"></textarea>
+          <div class="actions">
+            <button class="btn" type="reset">Reset</button>
+            <button class="btn primary" type="submit">Request Callback</button>
+          </div>
+          <small class="muted">By submitting, you agree to our terms and privacy policy.</small>
+        </form>
+      </div>
+      <aside>
+        <div class="card" style="padding:1rem">
+          <h3>Why Bansal Holidays?</h3>
+          <ul>
+            <li>Best-price assurance</li>
+            <li>Verified hotels and guides</li>
+            <li>Instant confirmations</li>
+            <li>24×7 travel concierge</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="container footer">
+      <div>Bansal Holidays &copy; <span id="year"></span>. All rights reserved.</div>
+      <div class="muted">Crafted with care for explorers worldwide.</div>
+    </footer>
+
+    <div class="cta-bar">
+      <a class="fab" href="#contact">Get Free Quote</a>
+      <button class="backtop" aria-label="Back to top">&uarr;</button>
+    </div>
+
+    <script defer src="script.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
